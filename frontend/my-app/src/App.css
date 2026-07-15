@@ -1,4 +1,4 @@
-#root {
+/* #root {
   max-width: 1280px;
   margin: 0 auto;
   padding: 2rem;
@@ -39,7 +39,7 @@
 
 .read-the-docs {
   color: #888;
-}
+} */
  /* איפוס בסיסי כדי למנוע שוליים מיותרים */
 body, html {
   margin: 0;
@@ -48,6 +48,17 @@ body, html {
   height: 100%;
   background-color: #f9fafb; /* הרקע הבהיר שאת אוהבת */
 }
+<<<<<<< Updated upstream
+ /* איפוס בסיסי כדי למנוע שוליים מיותרים */
+body, html {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100%;
+  background-color: #f9fafb; /* הרקע הבהיר שאת אוהבת */
+}
+=======
+>>>>>>> Stashed changes
 
 /* העטיפה הראשית של האפליקציה */
 .main-app-container {
@@ -70,7 +81,11 @@ body, html {
   align-items: center;    /* מוודא שגם בתוך העמוד התוכן יתמרכז */
 }
 
+<<<<<<< Updated upstream
 
+=======
+/* תיקון ספציפי ללוגין/הרשמה שיהיו ממש באמצע גם מבחינת גובה */
+>>>>>>> Stashed changes
 .main-app-container > .login-page, 
 .main-app-container > .register-page {
   justify-content: center;

@@ -12,6 +12,23 @@ export const getCommentsByPostId = async (req, res) => {
     }
 };
 
+<<<<<<< Updated upstream
+=======
+// export const getCommentById = async (req, res) => {
+//     try {
+//         const { id } = req.params;
+
+//         const comment = await CommentModel.getCommentById(id);
+        
+//         if (!comment) {
+//             return res.status(404).json({ error: 'Comment not found' });
+//         }
+//         res.json(comment);
+//     } catch (error) {
+//         res.status(500).json({ error: 'Failed to fetch comment' });
+//     }
+// };
+>>>>>>> Stashed changes
 
 export const createComment = async (req, res) => {
     try {

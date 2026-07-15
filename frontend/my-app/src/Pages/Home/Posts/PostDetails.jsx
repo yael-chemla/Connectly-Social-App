@@ -46,7 +46,10 @@ const save = async () => {
     if (!window.confirm("Are you sure you want to delete this post? All comments will be deleted too.")) return;
     
     try {
+<<<<<<< Updated upstream
 
+=======
+>>>>>>> Stashed changes
       await deletePost(post.id);
       onDeleted(post.id);
     } catch (err) {

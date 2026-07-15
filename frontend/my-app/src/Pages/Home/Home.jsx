@@ -4,6 +4,11 @@ import Header from "../Home/Header.jsx";
 import { UserContext } from "../../Hooks/UserContext.jsx";
 
 export default function Home() {
+<<<<<<< Updated upstream
+=======
+  // const { user } = useContext(UserContext);
+  // const { name } = useParams();
+>>>>>>> Stashed changes
   return (
     <div className="home-container">
       <Header />

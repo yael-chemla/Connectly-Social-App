@@ -17,10 +17,19 @@ export async function createComment(postId, userId, name, email, body) {
 }
 
 export async function updateComment(id, body) {    
+<<<<<<< Updated upstream
+=======
+    // ביצוע העדכון
+>>>>>>> Stashed changes
     await pool.execute(
         "UPDATE comments SET body = ? WHERE id = ?",
         [body, id]
     );
+<<<<<<< Updated upstream
+=======
+    
+    // שליפה מחדש כדי להחזיר את האובייקט המעודכן לקונטרולר
+>>>>>>> Stashed changes
     const [rows] = await pool.execute("SELECT * FROM comments WHERE id = ?", [id]);
     return rows[0]; 
 }
@@ -33,3 +42,10 @@ export async function deleteComment(id) {
 }
 
 
+<<<<<<< Updated upstream
+=======
+// export async function getCommentById(id) {
+//     const [rows] = await pool.execute("SELECT * FROM comments WHERE id = ?", [id]);
+//     return rows[0];
+// }
+>>>>>>> Stashed changes

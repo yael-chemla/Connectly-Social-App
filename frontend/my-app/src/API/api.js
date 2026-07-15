@@ -7,6 +7,10 @@ async function request(url, options = {}) {
     },
     ...options,
   });
+<<<<<<< Updated upstream
+=======
+  // const fullUrl = `${API_BASE}${url}`;
+>>>>>>> Stashed changes
   if (!res.ok) {
     const errorText = await res.text();
     throw new Error(errorText || "API Error");
@@ -23,6 +27,7 @@ export const api = {
       body: JSON.stringify(data),
     }),
   put: (url, data) =>
+    console.log(`[API] Sending PUT to ${url} with data:`, data) ||
     request(url, {
       method: "PUT", 
       body: JSON.stringify(data),
